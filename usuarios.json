@@ -1,0 +1,92 @@
+[
+    {
+        "usuario": "NeoHunter",
+        "contraseña": "109-122-115-121-106-119-55-53-55-58-",
+        "rol": "Jugador",
+        "nombre": "Nicolás Hunter",
+        "pais": "Argentina",
+        "plataforma_preferida": "PC",
+        "juego_favorito": "Hollow Knight",
+        "horas_jugadas": 340,
+        "nivel": 42,
+        "juegos_comprados": 2
+    },
+    {
+        "usuario": "DarkKnight",
+        "contraseña": "112-115-110-108-109-121-55-53-55-58-",
+        "rol": "Jugador",
+        "nombre": "Diego Caballero",
+        "pais": "Chile",
+        "plataforma_preferida": "PlayStation",
+        "juego_favorito": "Dark Souls III",
+        "horas_jugadas": 512,
+        "nivel": 58,
+        "juegos_comprados": 1
+    },
+    {
+        "usuario": "PixelMaster",
+        "contraseña": "117-110-125-106-113-55-53-55-58-",
+        "rol": "Jugador",
+        "nombre": "Pilar Martínez",
+        "pais": "Uruguay",
+        "plataforma_preferida": "Nintendo Switch",
+        "juego_favorito": "Stardew Valley",
+        "horas_jugadas": 210,
+        "nivel": 27,
+        "juegos_comprados": 2
+    },
+    {
+        "usuario": "EpicForge",
+        "contraseña": "107-116-119-108-106-55-53-55-58-",
+        "rol": "Desarrolladora",
+        "nombre": "Epic Forge Studios",
+        "pais": "Argentina",
+        "año_fundacion": 2015,
+        "sitio_web": "www.epicforge.com",
+        "juegos_publicados": 2
+    },
+    {
+        "usuario": "DreamByte",
+        "contraseña": "105-119-106-102-114-55-53-55-58-",
+        "rol": "Desarrolladora",
+        "nombre": "DreamByte Interactive",
+        "pais": "Brasil",
+        "año_fundacion": 2018,
+        "sitio_web": "www.dreambyte.com",
+        "juegos_publicados": 1
+    },
+    {
+        "usuario": "TitanStudios",
+        "contraseña": "121-110-121-102-115-55-53-55-58-",
+        "rol": "Desarrolladora",
+        "nombre": "Titan Studios",
+        "pais": "México",
+        "año_fundacion": 2010,
+        "sitio_web": "www.titanstudios.com",
+        "juegos_publicados": 1
+    },
+    {
+        "usuario": "admin_root",
+        "contraseña": "119-116-116-121-55-53-55-58-",
+        "rol": "Administrador",
+        "nombre": "Root Administrator",
+        "email": "admin_root@sistema.com",
+        "nivel_acceso": "Total"
+    },
+    {
+        "usuario": "admin_sistema",
+        "contraseña": "120-126-120-55-53-55-58-",
+        "rol": "Administrador",
+        "nombre": "Sistema Administrator",
+        "email": "admin_sistema@sistema.com",
+        "nivel_acceso": "Total"
+    },
+    {
+        "usuario": "admin_general",
+        "contraseña": "108-106-115-55-53-55-58-",
+        "rol": "Administrador",
+        "nombre": "General Administrator",
+        "email": "admin_general@sistema.com",
+        "nivel_acceso": "Total"
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "nombre": "Pixel Dungeon",
+        "desarrolladora": "EpicForge",
+        "precio": 8500.0,
+        "copias_vendidas": 44
+    },
+    {
+        "nombre": "Space Rescue",
+        "desarrolladora": "EpicForge",
+        "precio": 12000.0,
+        "copias_vendidas": 16
+    },
+    {
+        "nombre": "Neon Racer",
+        "desarrolladora": "DreamByte",
+        "precio": 5000.0,
+        "copias_vendidas": 81
+    },
+    {
+        "nombre": "Shadow Realms",
+        "desarrolladora": "TitanStudios",
+        "precio": 15000.0,
+        "copias_vendidas": 31
+    }
+]

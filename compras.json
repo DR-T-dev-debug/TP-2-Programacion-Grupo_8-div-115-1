@@ -1,0 +1,42 @@
+[
+    {
+        "jugador": "NeoHunter",
+        "juego": "Pixel Dungeon",
+        "desarrolladora": "EpicForge",
+        "precio": 8500.0,
+        "metodo_pago": "Tarjeta de Credito",
+        "fecha": "2025-06-01"
+    },
+    {
+        "jugador": "NeoHunter",
+        "juego": "Neon Racer",
+        "desarrolladora": "DreamByte",
+        "precio": 5000.0,
+        "metodo_pago": "MercadoPago",
+        "fecha": "2025-06-03"
+    },
+    {
+        "jugador": "DarkKnight",
+        "juego": "Shadow Realms",
+        "desarrolladora": "TitanStudios",
+        "precio": 15000.0,
+        "metodo_pago": "Tarjeta de Credito",
+        "fecha": "2025-06-02"
+    },
+    {
+        "jugador": "PixelMaster",
+        "juego": "Space Rescue",
+        "desarrolladora": "EpicForge",
+        "precio": 12000.0,
+        "metodo_pago": "MercadoPago",
+        "fecha": "2025-06-04"
+    },
+    {
+        "jugador": "PixelMaster",
+        "juego": "Pixel Dungeon",
+        "desarrolladora": "EpicForge",
+        "precio": 8500.0,
+        "metodo_pago": "Tarjeta de Credito",
+        "fecha": "2025-06-05"
+    }
+]
